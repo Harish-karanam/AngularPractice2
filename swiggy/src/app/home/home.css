@@ -1,0 +1,49 @@
+.home-container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background-image: url('https://cdn.pixabay.com/photo/2016/11/29/05/08/blur-1867128_1280.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+}
+
+.content {
+  position: relative;
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.content h1 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.content h1 span {
+  color: #ff4081;  /* FoodPandaa pink */
+}
+
+.content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.content img {
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}

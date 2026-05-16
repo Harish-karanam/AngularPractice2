@@ -1,0 +1,30 @@
+<p>dashboard works!</p>
+<div class="container mt-4">
+
+  <h2 class="text-center mb-4">Welcome to Swiggy</h2>
+
+  <div id="foodCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner"> 
+
+      <div class="carousel-item" *ngFor="let item of carouselItems; let i = index" [class.active]="i === 0">
+        <img [src]="item.image" class="d-block w-100" [alt]="item.name" style="height:400px; object-fit:cover;">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+          <h5>{{item.name}}</h5>
+          <p>{{item.description}}</p>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#foodCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#foodCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+
+  </div>
+
+</div>

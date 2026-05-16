@@ -1,0 +1,23 @@
+<div class="container mt-5" style="max-width: 400px;">
+  <h2>Login</h2>
+  <form #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)">
+
+    <!-- Email -->
+    <div class="mb-3">
+      <input type="email" name="email" ngModel required class="form-control" placeholder="Email">
+      <div class="text-danger mt-1" *ngIf="loginForm.submitted && loginForm.controls['email']?.invalid">
+        Email is required
+      </div>
+    </div>
+
+    <!-- Password -->
+    <div class="mb-3">
+      <input type="password" name="password" ngModel required minlength="6" class="form-control" placeholder="Password">
+      <div class="text-danger mt-1" *ngIf="loginForm.submitted && loginForm.controls['password']?.invalid">
+        Password is required (min 6 characters)
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">Login</button>
+  </form>
+</div>
